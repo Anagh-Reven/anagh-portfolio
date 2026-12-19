@@ -426,6 +426,34 @@ function App() {
               <div className="experienceContent">
                 <div className="experienceTop">
                   <div>
+                    <h3>Commonwealth Bank Software Engineering</h3>
+                    <p>Job Simulation • Forage</p>
+                  </div>
+
+                  <span>Dec 2026</span>
+                </div>
+
+                <ul>
+                  <li>
+                    Added optional goal icons to the C#/.NET backend and built
+                    a React/Redux emoji picker to edit them.
+                  </li>
+                  <li>
+                    Connected icon changes to an Axios PUT request and wrote an
+                    xUnit test for user-specific goal retrieval.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article className="experienceCard">
+              <div className="experienceIcon">
+                <BriefcaseBusiness />
+              </div>
+
+              <div className="experienceContent">
+                <div className="experienceTop">
+                  <div>
                     <h3>Tata GenAI Powered Data Analytics</h3>
                     <p>Job Simulation • Forage</p>
                   </div>
