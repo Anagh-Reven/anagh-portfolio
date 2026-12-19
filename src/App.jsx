@@ -77,19 +77,6 @@ const skillGroups = [
 
 const certificates = [
   {
-    title: "Tata GenAI Powered Data Analytics Job Simulation",
-    issuer: "Tata × Forage",
-    date: "September 11, 2026",
-    text:
-      "Exploratory data analysis and risk profiling, AI-based delinquency prediction, business reporting, data storytelling and AI-driven collections strategy.",
-    file: "/certificates/tata-genai.pdf",
-    credentialLabel: "User Verification ID",
-    credentialId: "6aa3db7d707c12e17f82f04b",
-    secondaryCredentialLabel: "Enrollment Verification ID",
-    secondaryCredentialId: "6aa3dc17166082799d42b5da",
-    verification: null,
-  },
-  {
     title: "Introduction to Generative AI",
     issuer: "Simplilearn SkillUp • Powered by Google Cloud",
     date: "September 14, 2026",
@@ -115,6 +102,33 @@ const certificates = [
     secondaryCredentialId: null,
     verification:
       "https://www.mygreatlearning.com/certificate/CKKKJFRI",
+  },
+  {
+    title: "Commonwealth Bank Software Engineering Job Simulation",
+    issuer: "Commonwealth Bank × Forage",
+    date: "December 19, 2026",
+    text:
+      "Extended a C#/.NET goal model, built a React/Redux emoji picker, saved icon changes through an API request, and wrote an xUnit test for user-specific goal retrieval.",
+    file: "/certificates/commonwealth-bank-software-engineering.pdf",
+    credentialLabel: "Enrollment Verification ID",
+    credentialId: "6b2629528c7ea0bed13bd08f",
+    secondaryCredentialLabel: null,
+    secondaryCredentialId: null,
+    verification:
+      "https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/xv8eSGu7nksKNiCQj_2sNmYuurxgpFYawco_6aa3db7d707c12e17f82f04b_1797664110932_completion_certificate.pdf",
+  },
+  {
+    title: "Tata GenAI Powered Data Analytics Job Simulation",
+    issuer: "Tata × Forage",
+    date: "September 11, 2026",
+    text:
+      "Exploratory data analysis and risk profiling, AI-based delinquency prediction, business reporting, data storytelling and AI-driven collections strategy.",
+    file: "/certificates/tata-genai.pdf",
+    credentialLabel: "User Verification ID",
+    credentialId: "6aa3db7d707c12e17f82f04b",
+    secondaryCredentialLabel: "Enrollment Verification ID",
+    secondaryCredentialId: "6aa3dc17166082799d42b5da",
+    verification: null,
   },
 ];
 
